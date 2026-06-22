@@ -2,9 +2,9 @@
 
 ## 🚀 About Me
 
-- **Registered Nutritionist** — Licensed Biologist officially registered in the Italian National Board of Biologists (Albo dei Biologi Sez. A — PIEMONTE, LIGURIA, VALLE D'AOSTA) since December 5, 2022 (Registration No. PLV_A3313).
-- **Building ML & DL Platforms** — Designing and developing Machine Learning and Deep Learning platforms tailored for biomedical environments, data engineering, RDBMS (SQLite, PostgreSQL), and Python development.
-- **Proud Stepfather** ---
+- **Registered Nutritionist** — Licensed Biologist officially registered in the Italian National Board of Biologists (Albo dei Biologi Sez. A — PIEMONTE, LIGURIA, VALLE D'AOSTA - Registration No. PLV_A3313).
+- **Building ML & DL Platforms** — Designing and developing Machine Learning and Deep Learning platforms tailored for biomedical environments, data engineering, RDBMS (SQLite, PostgreSQL), and Python development (with a focus on Data Analysis and Data Science)
+- **Proud Stepfather**
 
 ## 🎓 Education & Training
 
@@ -27,7 +27,8 @@
 - **Python Ecosystem & AI:** RESTful APIs, Flask, SQLAlchemy, Django, Pandas, NumPy, Scikit-Learn, TensorFlow, PyTorch, OpenCV, PySpark
 - **Data & Visualization:** Database Management & Advanced Querying (SQLite, PostgreSQL), Matplotlib, Seaborn, Plotly
 - **Tools & Enterprise ERP:** Microsoft Office Suite (Advanced Word, Excel, PowerPoint, Forms, Copilot with VBA scripting), SAP/MM, SAP/SD
-- **Languages:** - 🇮🇹 Italian (Native)
+- **Languages:**
+  - 🇮🇹 Italian (Native)
   - 🇬🇧 English (Native — Certificate No. 237647)
   - 🇪🇸 Spanish (Advanced)
   - 🇫🇷 French (Intermediate)
