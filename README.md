@@ -36,19 +36,25 @@
 
 ## 📬 Let's Connect
 
-<p align="left">
+<p>
   <a href="mailto:novelloruben@gmail.com">
     <img src="https://img.shields.io/badge/Email-CONTACT_ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  
+</p>
+
+<p>
   <a href="https://www.linkedin.com/in/ruben-novello">
     <img src="https://img.shields.io/badge/Linkedin-RUBEN_NOVELLO-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  
+</p>
+
+<p>
   <a href="https://github.com/ruben-novello">
     <img src="https://img.shields.io/badge/GitHub-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+</p>
 
+<p>
   <a href="https://wa.me/393384793110?text=Ciao%20Ruben%2C%20sono%20%5Binserisci%20nome%5D%20e%20lavoro%20per%20%5Bazienda%5D.%20Ho%20visto%20il%20tuo%20repository%20di%20GitHub%20e%20mi%20ha%20positivamente%20colpito.%20Ti%20andrebbe%20di%20chiamarmi%3F">
     <img src="https://img.shields.io/badge/WhatsApp-CHAT_WITH_ME-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
