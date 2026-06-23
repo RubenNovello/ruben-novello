@@ -9,7 +9,7 @@
 ## 🎓 Education & Training
 
 - **MSc in Artificial Intelligence for Biomedicine and Health** — Università degli Studi di Torino (Sept 2025 – Present)
-- **Master's Degree in Human Nutrition and Feeding** — Università degli Studi di Milano "La Statale" (Mar 2021)
+- **Master's Degree in Human Nutrition** — Università degli Studi di Milano "La Statale" (Mar 2021)
   - *Thesis:* "Sustainable Diets in the Epidemiological Literature: a Systematic Review"
 - **Bachelor's Degree in Gastronomic Sciences** — Università degli Studi di Scienze Gastronomiche di Pollenzo (Feb 2012)
   - *Thesis:* "Evaluation of school catering service satisfaction in the Municipality of Turin"
